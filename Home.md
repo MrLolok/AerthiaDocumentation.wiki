@@ -12,18 +12,18 @@ Aerthia è una modalità MMORPG ambientata nello spazio *(temi: Sci-Fi, CyberPun
 
 **Struttura della wiki**
 
-[Confederazioni](https://github.com/MrLolok/AerthiaDocumentation/wiki/Confederations)
+- [Confederazioni](https://github.com/MrLolok/AerthiaDocumentation/wiki/Confederations)
 
-[Economia](https://github.com/MrLolok/AerthiaDocumentation/wiki/Economia)
+- [Economia](https://github.com/MrLolok/AerthiaDocumentation/wiki/Economia)
 
-[Entità](https://github.com/MrLolok/AerthiaDocumentation/wiki/Entit%C3%A0)
+- [Entità](https://github.com/MrLolok/AerthiaDocumentation/wiki/Entit%C3%A0)
 
-[Incantamenti](https://github.com/MrLolok/AerthiaDocumentation/wiki/Incantamenti)
+- [Incantamenti](https://github.com/MrLolok/AerthiaDocumentation/wiki/Incantamenti)
 
-[Avamposti](https://github.com/MrLolok/AerthiaDocumentation/wiki/Avamposti)
+- [Avamposti](https://github.com/MrLolok/AerthiaDocumentation/wiki/Avamposti)
 
-[Regioni](https://github.com/MrLolok/AerthiaDocumentation/wiki/Regioni)
+- [Regioni](https://github.com/MrLolok/AerthiaDocumentation/wiki/Regioni)
 
-[Staff](https://github.com/MrLolok/AerthiaDocumentation/wiki/Staff)
+- [Staff](https://github.com/MrLolok/AerthiaDocumentation/wiki/Staff)
 
-[Stazioni](https://github.com/MrLolok/AerthiaDocumentation/wiki/Stazioni)
+- [Stazioni](https://github.com/MrLolok/AerthiaDocumentation/wiki/Stazioni)
