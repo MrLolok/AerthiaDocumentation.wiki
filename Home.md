@@ -3,8 +3,8 @@
 Aerthia è una modalità MMORPG ambientata nello spazio *(temi: Sci-Fi, CyberPunk, SteamPunk...)*
 
 **Cosa si deve fare su Aerthia?**
- - Seguire una storia con le relative missioni
- - Combattere contro mob, boss ed esplorare dungeon
- - Conquistare e difendere avamposti
- - Costruire e gestire la propria stazione spaziale
- - Farmare materiali nelle miniere sparse per il mondo di Aerthia o sulle proprie stazioni
+ - Completa le missioni per sbloccare: oggetti nello shop, Crafting
+ - Combattere contro mob: per ottenere loot per i Crafting e esperienza
+ - Conquistare e difendere avamposti per arricchirsi con gli i generatori prensenti all'interno
+ - Costruire e gestire la propria stazione spaziale per posizionare i propri estrattori
+ - Farmare materiali nelle miniere sparse per il mondo di Aerthia: Per ottenere materiali per i Crafting
