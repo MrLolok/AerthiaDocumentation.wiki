@@ -8,3 +8,4 @@ Aerthia è una modalità MMORPG ambientata nello spazio *(temi: Sci-Fi, CyberPun
  - Conquistare e difendere avamposti per arricchirsi con gli i generatori prensenti all'interno
  - Costruire e gestire la propria stazione spaziale per posizionare i propri estrattori
  - Farmare materiali nelle miniere sparse per il mondo di Aerthia: Per ottenere materiali per i Crafting
+ - Craftare i macchinari per ottenere siero comune, raro, mistico e leggendario per incantare le tue armi
