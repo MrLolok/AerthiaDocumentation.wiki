@@ -1,0 +1,1 @@
+Le confederazioni sono delle organizzazioni fondate dai giocatori per crescere insieme e organizzare attacchi per conquistare avamposti ottenendo bottini di guerra
