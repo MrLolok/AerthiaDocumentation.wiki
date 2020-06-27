@@ -1,5 +1,3 @@
-## Economia
-
 **Lista item**
 |Nome|Crafting|Costo|Missione|Funzionalità|Texture|
 |--|--|--|--|--|--|
