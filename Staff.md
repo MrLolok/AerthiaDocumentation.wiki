@@ -1,4 +1,3 @@
-## Staff
 |Nome|Telegram|Ruolo|Avatar|
 |--|--|--|--|
 |MrLolok|@EmisKilla|Project Manager & Developer|![MrLolok](https://cravatar.eu/avatar/MrLolok/50)|
