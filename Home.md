@@ -12,7 +12,7 @@ Aerthia è una modalità MMORPG ambientata nello spazio *(temi: Sci-Fi, CyberPun
 
 **Struttura della wiki**
 
-- [Confederazioni](https://github.com/MrLolok/AerthiaDocumentation/wiki/Confederations)
+- [Confederazioni](https://github.com/MrLolok/AerthiaDocumentation/wiki/Confederazioni)
 
 - [Economia](https://github.com/MrLolok/AerthiaDocumentation/wiki/Economia)
 
