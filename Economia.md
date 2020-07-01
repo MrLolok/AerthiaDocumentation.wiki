@@ -1,7 +1,7 @@
 **Lista item**
 |Nome|Crafting|Costo|Missione|Funzionalità|Texture|
 |--|--|--|--|--|--|
-|Lama Gelata|Nessuno|Non acquistabile|Tutorial|Possiede ghirigori col potere di immobilizzare colui che li osserva per troppo tempo||
+|Lama Gelata|![ciao](https://i.imgur.com/ZQlVPwb.png)|Non acquistabile|Tutorial|Possiede ghirigori col potere di immobilizzare colui che li osserva per troppo tempo||
 |Carburante||||Boccino contenente liquido proteico in grado di incrementare i tuoi punti esperienza di poco (consumabile)||
 |Essenza vitale||||Boccino contenente liquido in grado di incrementare la tua vita temporaneamente (raddoppia, 30 secondi, consumabile)||
 |Energy X||||Boccino contenente liquido in grado di incrementare di poco l'attacco temporaneamente (+25%, 30 secondi, consumabile)|![Energy X](https://i.imgur.com/ZKn2jOq.png)|
